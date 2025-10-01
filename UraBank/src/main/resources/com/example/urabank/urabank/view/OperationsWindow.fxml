@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<TabPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="com.example.urabank.controller.OperationsController"
+         tabClosingPolicy="UNAVAILABLE">
+
+    <tabs>
+        <Tab text="Depunere">
+            <VBox spacing="10" style="-fx-padding: 20;">
+                <Label text="Suma de depus:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtDepositAmount" promptText="Introdu suma"/>
+                <Button text="Depune" onAction="#handleDeposit"
+                        style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+            </VBox>
+        </Tab>
+
+        <Tab text="Retragere">
+            <VBox spacing="10" style="-fx-padding: 20;">
+                <Label text="Suma de retras:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtWithdrawAmount" promptText="Introdu suma"/>
+                <Button text="Retrage" onAction="#handleWithdraw"
+                        style="-fx-background-color: #f44336; -fx-text-fill: white;"/>
+            </VBox>
+        </Tab>
+
+        <Tab text="Transfer">
+            <VBox spacing="10" style="-fx-padding: 20;">
+                <Label text="Cont destinație:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtDestinationAccount" promptText="Introdu ID client"/>
+                <Label text="Suma:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtTransferAmount" promptText="Introdu suma"/>
+                <Label text="Descriere (opțional):"/>
+                <TextField fx:id="txtTransferDescription"/>
+                <Button text="Efectuează transfer" onAction="#handleTransfer"
+                        style="-fx-background-color: #2196F3; -fx-text-fill: white;"/>
+            </VBox>
+        </Tab>
+
+        <Tab text="Economii">
+            <VBox spacing="10" style="-fx-padding: 20;">
+                <Label text="Sold economii:" style="-fx-font-weight: bold;"/>
+                <Label fx:id="lblSavingsBalance" style="-fx-font-size: 16;"/>
+                <Label text="Suma:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtSavingsAmount" promptText="Introdu suma"/>
+                <HBox spacing="10">
+                    <Button text="Depune" onAction="#handleSavingsDeposit"
+                            style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+                    <Button text="Retrage" onAction="#handleSavingsWithdraw"
+                            style="-fx-background-color: #f44336; -fx-text-fill: white;"/>
+                </HBox>
+                <Label text="Dobândă anuală: 5%" style="-fx-font-style: italic;"/>
+            </VBox>
+        </Tab>
+    </tabs>
+</TabPane>

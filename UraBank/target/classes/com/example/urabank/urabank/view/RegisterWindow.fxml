@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javfx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.urabank.controller.RegisterController"
+      spacing="10" alignment="CENTER" style="-fx-padding: 20;">
+
+    <Text text="Înregistrare Client Nou" style="-fx-font-size: 20; -fx-font-weight: bold;"/>
+
+    <Label text="Prenume:"/>
+    <TextField fx:id="txtFirstName" promptText="Introdu prenumele"/>
+
+    <Label text="Nume:"/>
+    <TextField fx:id="txtLastName" promptText="Introdu numele"/>
+
+    <Label text="Client ID:"/>
+    <TextField fx:id="txtClientID" promptText="Introdu ID-ul clientului"/>
+
+    <Label text="PIN (4 cifre):"/>
+    <PasswordField fx:id="txtPIN" promptText="Introdu PIN-ul"/>
+
+    <Label text="Depozit inițial:"/>
+    <TextField fx:id="txtInitialDeposit" promptText="Introdu suma"/>
+
+    <Button text="Creează cont" onAction="#handleRegister"
+            style="-fx-background-color: #4CAF50; -fx-text-fill: white;"/>
+</VBox>
